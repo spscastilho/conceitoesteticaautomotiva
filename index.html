@@ -345,7 +345,10 @@
     }
     .services-cta p { color: #9d9d9d; margin: 0; max-width: 520px; font-weight: 300; }
     @media (min-width: 680px) { .services-grid { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 1024px) { .services-grid { grid-template-columns: 1fr 1fr 1fr; } }
+    @media (min-width: 1024px) {
+      .services-grid { grid-template-columns: 1fr 1fr 1fr; }
+      .services-grid .service-card:last-child:nth-child(3n+1) { grid-column: 2; }
+    }
 
     /* ==========================================================================
        SHOWCASE / GALERIA DE TRABALHOS (Ajustada sem barra de rolagem horizontal)
@@ -843,7 +846,7 @@
           <a class="btn-outline" href="#servicos">Ver serviços</a>
         </div>
         <div class="hero-meta hero-load d3">
-          <div><strong>6</strong><span>Serviços especializados</span></div>
+          <div><strong>7</strong><span>Serviços especializados</span></div>
           <div><strong>4</strong><span>Etapas em cada trabalho</span></div>
           <div><strong>1</strong><span>Entrega com conferência final</span></div>
         </div>
@@ -878,7 +881,7 @@
         <div class="section-head reveal">
           <span class="eyebrow-pill">Serviços</span>
           <h2>O que fazemos pelo seu veículo</h2>
-          <p>Seis frentes de trabalho, cada uma com seu processo. Escolha o serviço e peça um orçamento sem compromisso.</p>
+          <p>Sete frentes de trabalho, cada uma com seu processo. Escolha o serviço e peça um orçamento sem compromisso.</p>
         </div>
         <div class="services-grid">
           <article class="service-card reveal">
@@ -917,6 +920,12 @@
             <p>Remoção de odores, manchas e acúmulo de sujeira em bancos, forros, tapetes e painéis.</p>
             <a class="btn-ghost-line" href="https://wa.me/5518998108249?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20higieniza%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orçamento</a>
           </article>
+          <article class="service-card reveal">
+            <span class="service-index">07</span>
+            <h3>Oxi-sanitização automotiva</h3>
+            <p>Tratamento complementar com ozônio para auxiliar na redução de odores desagradáveis e melhorar a qualidade do ambiente interno do veículo.</p>
+            <a class="btn-ghost-line" href="https://wa.me/5518998108249?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20oxi-sanitiza%C3%A7%C3%A3o%20automotiva." target="_blank" rel="noopener">Pedir orçamento</a>
+          </article>
         </div>
         <div class="services-cta reveal">
           <p>Não sabe qual serviço escolher? Descreva o estado do seu carro e a gente indica o melhor caminho.</p>
@@ -949,12 +958,12 @@
               </div>
             </div>
 
-            <!-- Card 2: Higienização de Interiores -->
+            <!-- Card 2: Higienização de Interiores e Oxi-Sanitização Automotiva -->
             <div class="showcase-card">
               <span class="showcase-badge badge-orange">Higienização ↗</span>
-              <img src="trabalho_higienizacao.jpg" alt="Higienização de bancos e interiores">
+              <img src="trabalho_higienizacao.jpg" alt="Higienização de bancos, interiores e oxi-sanitização automotiva">
               <div class="showcase-overlay">
-                <h3>Higienização Interna</h3>
+                <h3>Higienização Interna &amp; Oxi-Sanitização Automotiva</h3>
                 <p>Extração profunda em bancos, tecidos, couro e teto.</p>
               </div>
             </div>
